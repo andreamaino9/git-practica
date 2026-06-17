@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function dividir(a,b){
+            console.trace("Rasreando la funcion dividir");
+            debugger;
+            if (b === 0){
+            console.error("Error dividir por cero");
+            return null; 
+            }
+            return a/ b;
+            }
+
+            const resultado = dividir(10, 0);
+            console.log("resultado:", resultado);
+    </script>
+</body>
+</html>
